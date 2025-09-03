@@ -1,0 +1,4 @@
+APP_NAME=Vechiculos
+DEBUG=True
+DATABASE_URL=postgresql+asyncpg://postgres:12345@localhost:5432/vehiculos
+DATABASE_URL_SYNC=postgresql+psycopg2://postgres:12345@localhost:5432/vehiculos

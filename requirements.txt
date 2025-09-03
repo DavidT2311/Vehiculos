@@ -1,0 +1,16 @@
+fastapi
+uvicorn[standard]
+SQLAlchemy
+psycopg2
+asyncpg
+alembic
+python-jose[cryptography]
+passlib[bcrypt]
+pytest
+httpx
+loguru
+pydantic-settings
+pydantic[email]
+fastapi-mail
+cloudinary
+python-multipart
